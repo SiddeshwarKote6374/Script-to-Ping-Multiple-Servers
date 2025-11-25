@@ -1,0 +1,7 @@
+import os
+servers = ["8.8.8.8", "1.1.1.1", "google.com"]
+
+
+for server in servers:
+print(f"\nPinging {server}...")
+os.system(f"ping {server} -n 2")
